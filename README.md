@@ -84,15 +84,15 @@ Data Scraping → Cleaning → EDA → ML Modeling → MLflow Tracking → Strea
 
 ## ⚙️ Project Structure
 
-📁 E-commerce AI Assistant/
-├── 📂 data/               # Raw & processed data
-├── 📂 notebooks/          # Cleaning & EDA & experiments
-├── 📂 models/             # Trained models
-├── 📂 dashboard/          # Streamlit app
-├── 📂 api/                # FastAPI endpoints
-├── 📂 mlruns/             # Experiment MLflow tracking
-├── 📂 docker/             # Docker setup
-└── 📂 .github/workflows/  # CI/CD automation
+- 📁 E-commerce AI Assistant/
+- ├── 📂 data/               # Raw & processed data
+- ├── 📂 notebooks/          # Cleaning & EDA & experiments
+- ├── 📂 models/             # Trained models
+- ├── 📂 dashboard/          # Streamlit app
+- ├── 📂 api/                # FastAPI endpoints
+- ├── 📂 mlruns/             # Experiment MLflow tracking
+- ├── 📂 docker/             # Docker setup
+- └── 📂 .github/workflows/  # CI/CD automation
 
 ## 🚀 Quick Start
 ### Run Locally:
@@ -105,9 +105,9 @@ docker build -t ecommerce-ml .
 docker run -p 8502:8501 -p 8001:8000 ecommerce-ml
 
 # 3. Access the system
-# Dashboard: http://localhost:8502
-# API Docs: http://localhost:8001/docs
-# MLflow: http://localhost:5000
+- Dashboard: http://localhost:8502
+- API Docs: http://localhost:8001/docs
+- MLflow: http://localhost:5000
 
 
 
