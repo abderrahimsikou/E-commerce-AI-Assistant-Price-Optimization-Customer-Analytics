@@ -1,0 +1,14 @@
+artifact_uri: file:///content/mlruns/953387935060302117/729efae48ef444cfa591938b29e9cfc5/artifacts
+end_time: 1762770951494
+entry_point_name: ''
+experiment_id: '953387935060302117'
+lifecycle_stage: active
+run_id: 729efae48ef444cfa591938b29e9cfc5
+run_name: Decision Tree
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762770948574
+status: 3
+tags: []
+user_id: root

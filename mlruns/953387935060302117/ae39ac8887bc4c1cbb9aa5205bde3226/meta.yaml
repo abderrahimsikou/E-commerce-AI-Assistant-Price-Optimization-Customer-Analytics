@@ -1,0 +1,14 @@
+artifact_uri: file:///content/mlruns/953387935060302117/ae39ac8887bc4c1cbb9aa5205bde3226/artifacts
+end_time: 1762770594050
+entry_point_name: ''
+experiment_id: '953387935060302117'
+lifecycle_stage: active
+run_id: ae39ac8887bc4c1cbb9aa5205bde3226
+run_name: Linear Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762770594029
+status: 4
+tags: []
+user_id: root

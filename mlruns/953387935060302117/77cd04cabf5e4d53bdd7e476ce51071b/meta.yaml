@@ -1,0 +1,14 @@
+artifact_uri: file:///content/mlruns/953387935060302117/77cd04cabf5e4d53bdd7e476ce51071b/artifacts
+end_time: 1762770948572
+entry_point_name: ''
+experiment_id: '953387935060302117'
+lifecycle_stage: active
+run_id: 77cd04cabf5e4d53bdd7e476ce51071b
+run_name: Gradient Boosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762770945575
+status: 3
+tags: []
+user_id: root

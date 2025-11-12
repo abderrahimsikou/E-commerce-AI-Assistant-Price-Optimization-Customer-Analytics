@@ -1,0 +1,102 @@
+📈 Cluster Performance Analysis
+Cluster 0: 🛍️ High-Performance Value Products
+*(1,150 products - 58% of portfolio)*
+
+Price Strategy: ₋101.75 SAR (Most affordable)
+
+Discount Power: 47.57% (Highest discount range)
+
+Customer Satisfaction: 4.17/5 (Excellent ratings)
+
+Brand Presence: 47% official stores
+
+Description: Concise (59 chars, 10 words)
+
+🎯 Business Insight:
+This cluster represents your cash cow - affordable products with strong customer appeal and proven market demand. The high discount strategy is effectively driving sales and customer satisfaction.
+
+✅ Recommended Actions:
+
+Increase inventory and marketing budget allocation
+
+Expand similar product lines
+
+Maintain current discount strategy
+
+Cluster 1: ⚠️ Underperforming Products Requiring Intervention
+*(501 products - 25% of portfolio)*
+
+Price Point: ₋117.58 SAR (Competitive pricing)
+
+Discount Level: 46.03% (Aggressive discounts)
+
+Critical Issue: 0.10 ratings (Alarmingly low engagement)
+
+Brand Trust: 40% official stores
+
+Marketing: Minimal description effort
+
+🎯 Business Insight:
+Despite competitive pricing and discounts, these products suffer from extremely low customer engagement, indicating potential quality issues, poor marketing, or mismatched customer expectations.
+
+🚨 Recommended Actions:
+
+Conduct product quality audit
+
+Implement targeted marketing campaigns
+
+Consider product line rationalization
+
+Add customer review incentives
+
+Cluster 2: 💎 Premium Luxury Segment
+*(250 products - 13% of portfolio)*
+
+Premium Pricing: ₋346.08 SAR (Luxury tier)
+
+Discount Strategy: 31.73% (Conservative discounts)
+
+Quality Perception: 3.72/5 (Good premium acceptance)
+
+Exclusivity: 30% official stores
+
+Presentation: Detailed descriptions (65 chars)
+
+🎯 Business Insight:
+This cluster represents your premium brand positioning - customers are willing to pay higher prices for perceived quality, requiring minimal discount incentives.
+
+💼 Recommended Actions:
+
+Develop luxury brand marketing strategy
+
+Focus on quality and exclusivity messaging
+
+Consider premium packaging and presentation
+
+Target affluent customer segments
+
+Cluster 3: 📝 Technical/Specialty Products
+*(80 products - 4% of portfolio)*
+
+Mid-range Pricing: ₋152.16 SAR (Value positioning)
+
+Discount Attraction: 43.97% (Strong incentives)
+
+Engagement Level: 2.94/5 (Needs improvement)
+
+Brand Challenge: Only 8% official stores
+
+Key Differentiator: Extensive descriptions (129 chars, 20 words)
+
+🎯 Business Insight:
+These are complex products requiring detailed explanation - likely technical, specialized, or feature-rich items that need substantial customer education.
+
+🎯 Recommended Actions:
+
+Enhance product documentation and tutorials
+
+Develop educational marketing content
+
+Consider video demonstrations
+
+Partner with expert reviewers
