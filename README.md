@@ -101,8 +101,8 @@ Data Scraping → Cleaning → EDA → ML Modeling → MLflow Tracking → Strea
 git clone https://github.com/abderrahimsikou/E-commerce-AI-Assistant-Price-Optimization-Customer-Analytics.git
 
 # 2. Build and run with Docker
-docker build -t ecommerce-ml .
-docker run -p 8502:8501 -p 8001:8000 ecommerce-ml
+- docker build -t ecommerce-ml .
+- docker run -p 8502:8501 -p 8001:8000 ecommerce-ml
 
 # 3. Access the system
 - Dashboard: http://localhost:8502
