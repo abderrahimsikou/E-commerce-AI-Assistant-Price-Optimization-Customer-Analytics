@@ -1,18 +1,16 @@
-# 🛍️ E-commerce AI Assistant: Price Optimization & Customer Analytics
+# 🛍️ AI Assistant: Price Optimization & Customer Analytics
 
-Complete AI system helping small e-commerce stores make smarter, data-driven decisions
+Complete AI system helping business make smarter, data-driven decisions
 
 ## 🎯 Business Value
 
-### Problems I Solve for E-commerce Stores:
+### Problems I Solve:
 - ❓ "How to set the right product price? " → Predictive pricing model based on market & reviews
 - ⏱️ "Losing time in manual research?"     → Automated competitor data scraping  
 - 📊 "Unclear customer behavior? "         → Smart customer segmentation using clustering
 - 💬 "Data without insights? "             → Interactive dashboard for decision making
 
-## 🎯 For E-commerce Business Owners
-
-### How This Helps Your Store:
+### How This Helps:
 
 # Before - Manual Process
 -  Guess product prices                 ❌
@@ -24,7 +22,6 @@ Complete AI system helping small e-commerce stores make smarter, data-driven dec
 -  Automated market monitoring          ✅
 -  Groups customers intelligently       ✅
         
-
 ## 🛠️ Technical Solution
 
 ### End-to-End Machine Learning Pipeline:
@@ -63,7 +60,7 @@ Data Scraping → Cleaning → EDA → ML Modeling → MLflow Tracking → Strea
 
 - Shows customer clusters & product categories
 
-- Built for non-technical e-commerce owners
+- Built for non-technical owners
 
 🔌 6. FastAPI Backend
 
@@ -81,10 +78,9 @@ Data Scraping → Cleaning → EDA → ML Modeling → MLflow Tracking → Strea
 
 - 📈 Plan to add data drift monitoring + auto retraining pipeline
 
-
 ## ⚙️ Project Structure
 
-- 📁 E-commerce AI Assistant/
+- 📁 AI Assistant/
 - ├── 📂 data/               # Raw & processed data
 - ├── 📂 notebooks/          # Cleaning & EDA & experiments
 - ├── 📂 models/             # Trained models
@@ -108,9 +104,6 @@ git clone https://github.com/abderrahimsikou/E-commerce-AI-Assistant-Price-Optim
 - Dashboard: http://localhost:8502
 - API Docs: http://localhost:8001/docs
 - MLflow: http://localhost:5000
-
-
-
 
 
 
